@@ -1,3 +1,16 @@
 {
-  "name": "paules-webdesign-foehr"
+  "name": "paules-webdesign-foehr",
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "paules-webdesign-foehr.de"
+        }
+      ],
+      "destination": "https://www.paules-webdesign-foehr.de/:path*",
+      "permanent": true
+    }
+  ]
 }
