@@ -262,12 +262,9 @@ export default function Contact() {
             )}
           </div>
 
-          {/* Direkter Kontakt */}
+          {/* Kontaktinformationen */}
           <div className="space-y-8">
             <div>
-              <h3 className="text-xl font-semibold text-dunkel-900 mb-6">
-                Direkter Kontakt
-              </h3>
               <div className="space-y-4">
                 <a
                   href="mailto:paule@paules-webdesign-foehr.de"

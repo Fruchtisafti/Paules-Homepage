@@ -15,7 +15,7 @@ export default function Footer() {
             <p className="text-sand-300 text-sm leading-relaxed">
               Professionelle Webseiten für Föhr.
               <br />
-              Von der Idee bis zum Hosting.
+              Von der Idee bis zur Umsetzung.
             </p>
           </div>
 

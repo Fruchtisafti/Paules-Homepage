@@ -36,7 +36,6 @@ const plans = [
     description: 'Für besondere Anforderungen',
     features: [
       'Größere Websites oder spezielle Features',
-      'Online-Buchungssystem oder einfacher Shop',
       'Erweiterte SEO-Optimierung',
       'Optional mehrsprachig',
       '6 Monate Betreuung inklusive',
