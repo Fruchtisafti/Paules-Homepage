@@ -186,11 +186,15 @@ export default function Pricing() {
         <div className="mt-16 text-center">
           <div className="inline-block bg-white rounded-xl p-6 shadow-md border border-sand-200">
             <h4 className="font-semibold text-dunkel-900 mb-2">
-              Hosting & Wartung
+              Hosting & Domain
             </h4>
+            <p className="text-dunkel-800/70 text-sm mb-2">
+              <strong>90 €/Jahr</strong>
+            </p>
             <p className="text-dunkel-800/70 text-sm">
-              Optionales Hosting-Paket: <strong>170€ netto/Jahr</strong> inkl. Wartung, 
-              30 GB Speicher und bis zu 3 DE-Domains.
+              Optional: Website-Betreuung: <strong>+170 €/Jahr</strong>
+              <br />
+              <span className="text-xs">(Wartung, kleine Änderungen, technischer Support)</span>
             </p>
           </div>
         </div>
