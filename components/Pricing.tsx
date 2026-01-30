@@ -189,7 +189,7 @@ export default function Pricing() {
               Hosting & Wartung
             </h4>
             <p className="text-dunkel-800/70 text-sm">
-              Optionales Hosting-Paket: <strong>90€ netto/Jahr</strong> inkl. Wartung, 
+              Optionales Hosting-Paket: <strong>170€ netto/Jahr</strong> inkl. Wartung, 
               30 GB Speicher und bis zu 3 DE-Domains.
             </p>
           </div>
